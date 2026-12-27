@@ -1,0 +1,11 @@
+{
+  "name": "motorsport-module-system",
+  "version": "1.0.0",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^7.1.2"
+  }
+}
